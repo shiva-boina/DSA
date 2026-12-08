@@ -13,9 +13,9 @@ for i in range(len(prefix)):
     else:
         left=prefix[i]//(i+1)
         right=(prefix[-1]-prefix[i])//(len(prefix)-1-i)
-    print(left,right)
+    # print(left,right)
     diff=abs(left-right)
-    print(diff)
+    # print(diff)
     if diff<min_diff:
         min_diff=diff
         min_index=i
